@@ -23,7 +23,7 @@ This section is for using redpen, not building on it. You open an HTML file, cli
 
 You need:
 
-- [HTML Clay](https://htmlclay.com), which opens the file and connects it to a program on your computer.
+- [Hyperclay Desktop](https://htmlclay.com), which opens the file and connects it to a program on your computer.
 - An AI agent you can run from the terminal. The example uses [Claude Code](https://claude.com/claude-code): `claude --version` should print a version number.
 - Python 3.
 
@@ -43,13 +43,13 @@ Keep that order. Save the file with the `.htmlclay` extension.
 **3. Connect them.** On macOS, make the `htmlclay` command available in this terminal first:
 
 ```sh
-alias htmlclay="/Applications/HTMLClay.app/Contents/MacOS/htmlclay"
+alias hyperclay="/Applications/Hyperclay Desktop.app/Contents/MacOS/htmlclay"
 ```
 
 Then start the connection and leave it running:
 
 ```sh
-htmlclay wire serve page.htmlclay -- bash claude-agent.sh
+hyperclay wire serve page.htmlclay -- bash claude-agent.sh
 ```
 
 **4. Comment.** Double click `page.htmlclay`. The redpen dock sits in the bottom right corner. Press `C`, click the phrase you want changed, write the change, and click outside the box. The comment sends, the dock's wire dot fills while the agent works, and the page updates when it is done. A small change usually takes fifteen seconds to a minute.
@@ -57,7 +57,7 @@ htmlclay wire serve page.htmlclay -- bash claude-agent.sh
 Things to know:
 
 - **The agent runs as you.** It can read and change any file you can, in the folder you started it from. `--permission-mode acceptEdits` in the script lets it edit without asking about each change. Use a stricter mode if you want to approve each one.
-- **Your file goes to the agent's provider**, under your account with them. HTML Clay and redpen send it nowhere.
+- **Your file goes to the agent's provider**, under your account with them. Hyperclay Desktop and redpen send it nowhere.
 - **One comment at a time.** A comment you send while the agent is working waits its turn, and sends when the agent finishes. Keep the page open in one tab only: two tabs can run two agents on the same file, and one edit can overwrite the other.
 - **No agent running?** Comments stay on the page, stored in your browser. **Copy JSON** in the dock copies them all, ready to paste into any agent.
 
