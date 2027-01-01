@@ -36,7 +36,7 @@ You need:
 <script>RedpenReview.mount({});</script>
 ```
 
-Keep that order. Save the file with the `.htmlclay` extension.
+Keep that order. Save the file with the `.hyperclay` extension.
 
 **2. Get the agent program.** Download [`examples/claude-agent.sh`](examples/claude-agent.sh) and save it next to the page. It hands your comment to Claude Code, prints "thinking" while the agent works, and sends back what it says.
 
@@ -49,10 +49,10 @@ alias hyperclay="/Applications/Hyperclay Desktop.app/Contents/MacOS/htmlclay"
 Then start the connection and leave it running:
 
 ```sh
-hyperclay wire serve page.htmlclay -- bash claude-agent.sh
+hyperclay wire serve page.hyperclay -- bash claude-agent.sh
 ```
 
-**4. Comment.** Double click `page.htmlclay`. The redpen dock sits in the bottom right corner. Press `C`, click the phrase you want changed, write the change, and click outside the box. The comment sends, the dock's wire dot fills while the agent works, and the page updates when it is done. A small change usually takes fifteen seconds to a minute.
+**4. Comment.** Double click `page.hyperclay`. The redpen dock sits in the bottom right corner. Press `C`, click the phrase you want changed, write the change, and click outside the box. The comment sends, the dock's wire dot fills while the agent works, and the page updates when it is done. A small change usually takes fifteen seconds to a minute.
 
 Things to know:
 
@@ -432,7 +432,7 @@ appear only from the second exchange onwards.
 ```json
 {
   "kind": "comment",
-  "page": "index.htmlclay",
+  "page": "index.hyperclay",
   "said": "two sentences, not three",
   "turn": 2,
   "thread": [
